@@ -1,7 +1,7 @@
 
 ## Gestion des Exceptions en Java
 
-Ce projet illustre la gestion des exceptions en Java à travers un TP universitaire.  
+Ce projet illustre la gestion des exceptions en Java.  
 L'objectif principal est de comprendre comment créer et utiliser des exceptions personnalisées.
 
 ### Points Importants sur les Exceptions en Java
@@ -19,7 +19,7 @@ L'objectif principal est de comprendre comment créer et utiliser des exceptions
 4. **Blocs try-catch** :  
    Utilisés pour capturer et traiter les exceptions, garantissant une exécution continue du programme.
 
-### TP : Gestion des Exceptions (Exercice Universitaire)
+### Le projet
 
 Nous avons créé une classe `EntierNaturel` pour gérer des entiers naturels (positifs ou nuls) et une exception personnalisée `NombreNegatifException`.  
 Les fonctionnalités incluent :
